@@ -4,18 +4,17 @@ class Solution {
         HashSet<Integer> set = new HashSet<>();
         for(int num:nums){
             set.add(num);
-
         }
         int longest = 0;
         for(int num:set){
             if(!set.contains(num-1)){
+                int count = 1;
                 int current = num;
-                int count =1;
                 while(set.contains(current+1)){
-                     current++;
-                     count++;
+                    count++;
+                    current++;
                 }
-                longest = Math.max(longest,count);
+                longest = Math.max(count,longest);
             }
         }
         return longest;
