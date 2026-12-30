@@ -1,6 +1,5 @@
 class Solution {
     public int maxProfit(int[] prices) {
-
         int left = 0;
         int right = 1;
         int maxprofit = 0;
@@ -10,11 +9,10 @@ class Solution {
                 maxprofit = Math.max(maxprofit,profit);
             }
             else{
-                left = right;
+                left=right;
             }
             right++;
         }
         return maxprofit;
-        
     }
 }
